@@ -1,0 +1,13 @@
+{
+  "raw_rows": 541909,
+  "clean_rows": 392692,
+  "unique_customers": 4338,
+  "unique_products": 3866,
+  "unique_invoices": 18532,
+  "unique_countries": 37,
+  "date_min": "2022-12-01 08:26:00",
+  "date_max": "2023-12-09 12:50:00",
+  "kmeans_k": 4,
+  "kmeans_inertia": 3987.61,
+  "kmeans_silhouette": 0.3357
+}

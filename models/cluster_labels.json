@@ -1,0 +1,42 @@
+{
+  "0": {
+    "segment": "Occasional",
+    "description": "Recent or light-frequency buyers with lower spend. Ideal for onboarding offers and repeat-purchase nudges.",
+    "color": "#f4a261",
+    "recency_mean": 17.06,
+    "frequency_mean": 2.12,
+    "monetary_mean": 540.35,
+    "customer_count": 808,
+    "share_pct": 18.63
+  },
+  "1": {
+    "segment": "At-Risk",
+    "description": "Inactive customers with long recency gaps and low frequency/spend. Ideal for win-back campaigns.",
+    "color": "#e63946",
+    "recency_mean": 179.43,
+    "frequency_mean": 1.32,
+    "monetary_mean": 347.61,
+    "customer_count": 1642,
+    "share_pct": 37.85
+  },
+  "2": {
+    "segment": "High-Value",
+    "description": "Recent, frequent, and high-spending VIP customers. Ideal for loyalty rewards and early product access.",
+    "color": "#2a9d8f",
+    "recency_mean": 10.39,
+    "frequency_mean": 13.99,
+    "monetary_mean": 8290.35,
+    "customer_count": 685,
+    "share_pct": 15.79
+  },
+  "3": {
+    "segment": "Regular",
+    "description": "Steady repeat shoppers with moderate spend and purchase cadence. Ideal for cross-sell bundles.",
+    "color": "#457b9d",
+    "recency_mean": 67.8,
+    "frequency_mean": 4.21,
+    "monetary_mean": 1829.55,
+    "customer_count": 1203,
+    "share_pct": 27.73
+  }
+}
